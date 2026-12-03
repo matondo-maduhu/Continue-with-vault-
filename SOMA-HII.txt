@@ -1,0 +1,21 @@
+APP YA MAJARIBIO YA "CONTINUE WITH VAULT"
+=========================================
+Hii ni app ndogo inayofanya kazi kama msanidi mwingine. Ukibonyeza kitufe inajaribu mzunguko mzima
+na kukuonyesha "Imefanya kazi" au kosa.
+
+HATUA
+1. Weka folda hii kwenye GitHub, kisha Vercel: Add New > Project > chagua repo hiyo > Deploy.
+2. Fungua anwani ya app (mfano https://app-ya-majaribio.vercel.app). Itakuonyesha:
+   - vitu vilivyokosekana, na
+   - "Callback URL ya kusajili" (nakili hiyo).
+3. Kwenye Vault: Mipangilio > Wasanidi > Sajili app. Callback URL = ile uliyonakili.
+   Kisha Apps (Vault ID) > Idhinisha (kama wewe ni admin).
+4. Kwenye Vercel: Settings > Environment Variables, weka 5 hizi (kisha Redeploy):
+   VAULT_URL            = anwani ya Vault yako, bila "/" mwishoni
+   VAULT_CLIENT_ID      = ya app uliyosajili
+   VAULT_CLIENT_SECRET  = ya app uliyosajili
+   APP_URL              = anwani ya app hii, bila "/" mwishoni
+   SESSION_SECRET       = maneno marefu ya nasibu (herufi 32 au zaidi)
+5. Fungua app tena, bonyeza "Continue with Vault", ruhusu. Utarudi ukiona "Imefanya kazi".
+
+Ukimaliza majaribio, futa app hii kwenye Vault (Mipangilio > Wasanidi > Futa).
